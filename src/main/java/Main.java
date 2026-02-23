@@ -5,10 +5,10 @@ public class Main {
         cuenta1 = new CCuenta("Antonio López",
                 "1000-2365-85-1230456789", 2500, 0);
 
-        operativa_cuenta(cuenta1);
+        operativa_cuenta(cuenta1, 695f);
     }
 
-    public static void operativa_cuenta(CCuenta cuenta) {
+    public static void operativa_cuenta(CCuenta cuenta, float cantidad) {
         double saldoActual;
 
         saldoActual = cuenta.estado();
@@ -22,7 +22,7 @@ public class Main {
 
         try {
             System.out.println("Ingreso en cuenta");
-            cuenta.ingresar(695);
+            cuenta.ingresar(cantidad);
         } catch (Exception e) {
             System.out.print("Fallo al ingresar");
         }
